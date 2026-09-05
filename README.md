@@ -78,7 +78,6 @@ Tools & Platforms
 - 🌙 Night Owl Developer
 - 🎮 Gamer at Heart
 - 📚 Loves Learning New Technologies
-- 🐞 Debugging is my therapy
 
 ---
 
