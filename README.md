@@ -97,5 +97,4 @@ If you like my work, consider:
 
 - ⭐ Starring my repositories
 - 🤝 Following me on GitHub
-- 💬 Opening issues or starting discussions
 
